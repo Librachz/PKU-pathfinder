@@ -1,0 +1,31 @@
+<RCC>
+    <qresource prefix="/new/prefix1">
+        <file>background.png</file>
+    </qresource>
+    <qresource prefix="/">
+        <file>background.png</file>
+        <file>icon.jpg</file>
+        <file>map.jpg</file>
+        <file>pku.png</file>
+        <file>searchicon.png</file>
+        <file>start.png</file>
+        <file>yannanyuan.png</file>
+        <file>ForRiver.mp3</file>
+        <file>changchunyuan.png</file>
+        <file>langrunyuan.jpg</file>
+        <file>weiminghu.jpg</file>
+        <file>tushuguan.png</file>
+        <file>weixiuyuan.png</file>
+        <file>chengzeyuan.png</file>
+        <file>changchunxinyuan.png</file>
+        <file>changchunxinyuanpark.png</file>
+        <file>jingchunyuan.png</file>
+        <file>yandongyuan.png</file>
+        <file>shaoyuan.png</file>
+        <file>jingyuan.png</file>
+        <file>baijiang.png</file>
+        <file>wusi.png</file>
+        <file>zhongguanyuan.png</file>
+        <file>zhongguanxinyuan.png</file>
+    </qresource>
+</RCC>

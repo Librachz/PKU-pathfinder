@@ -1,0 +1,21 @@
+# Qt 编译输出
+build/
+*.o
+*.obj
+*.exe
+*.dll
+*.lib
+*.exp
+moc_*.cpp
+moc_*.h
+ui_*.h
+qrc_*.cpp
+*.qm
+
+# Qt Creator 本地配置
+*.pro.user
+*.pro.user.*
+.qtcreator/
+
+# 大文件
+视频.mp4
